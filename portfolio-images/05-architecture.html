@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>QGame · How it's built</title>
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+<div class="backdrop"></div><div class="dots"></div>
+
+<div class="left">
+  <div class="brand">
+    <img src="../images/logo/original.png" alt="">
+    <div><div class="name">QGame</div><div class="tag">Educational Games Platform</div></div>
+  </div>
+  <div class="label">How it's built <span class="count">05 / 05</span></div>
+  <h1><em>Micro-frontends</em> loaded at runtime</h1>
+  <p class="lead">Each game lives in its own repository and is loaded at runtime into a static, framework-free shell.</p>
+  <ul class="points">
+    <li><div class="ic"><i data-icon="box"></i></div><div><b>Web Components</b><span>Each game defines one &lt;game-component&gt;</span></div></li>
+    <li><div class="ic"><i data-icon="shield"></i></div><div><b>Shadow DOM isolation</b><span>All 11 games keep their styles in a shadow root</span></div></li>
+    <li><div class="ic"><i data-icon="download"></i></div><div><b>Loaded at runtime</b><span>game.js adds the script for the slug in the URL</span></div></li>
+    <li><div class="ic"><i data-icon="cloud"></i></div><div><b>Static, no build step</b><span>Vanilla HTML, CSS and JS on Cloudflare Pages</span></div></li>
+  </ul>
+  <div class="url"><i data-icon="globe"></i>qgame.pages.dev</div>
+</div>
+
+<div class="stage">
+  <div class="frame" style="left:30px; top:50px; width:660px;">
+    <div class="bar"><i></i><i></i><i></i><div class="addr">qgame.pages.dev/game.html?slug=math-game</div></div>
+    <img src="shots/play-math.png" alt="">
+  </div>
+  <div class="zone nav" style="left:33.0px; top:84.0px; width:654.0px; height:28.9px;"></div>
+  <div class="zone game" style="left:87.8px; top:124.2px; width:544.3px; height:276.6px;"></div>
+  <div class="zone foot" style="left:33.0px; top:412.1px; width:654.0px; height:78.9px;"></div>
+  <div class="code" style="left:96px; top:534px;"><div class="file">game.js</div><span class="k">const</span> slug = urlParams.<span class="f">get</span>(<span class="s">'slug'</span>)
+<span class="k">const</span> gameComponentUrl = <span class="s">`https://qgame-studio.github.io/${slug}/script.js`</span>
+<span class="k">const</span> gameComponent = document.<span class="f">createElement</span>(<span class="s">'script'</span>)
+gameComponent.src = gameComponentUrl
+document.documentElement.<span class="f">appendChild</span>(gameComponent)</div>
+  <div class="callout" style="left:196px; top:83px;"><span class="n">1</span>&lt;navbar-component&gt;</div>
+  <div class="callout" style="left:90px; top:364px;"><span class="n">2</span>&lt;game-component&gt;</div>
+  <div class="callout" style="left:478px; top:452px;"><span class="n">3</span>&lt;footer-component&gt;</div>
+</div>
+
+<script src="icons.js"></script>
+</body>
+</html>

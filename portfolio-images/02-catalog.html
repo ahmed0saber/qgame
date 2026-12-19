@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>QGame · Games catalog</title>
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+<div class="backdrop"></div><div class="dots"></div>
+
+<div class="left">
+  <div class="brand">
+    <img src="../images/logo/original.png" alt="">
+    <div><div class="name">QGame</div><div class="tag">Educational Games Platform</div></div>
+  </div>
+  <div class="label">Games catalog <span class="count">02 / 05</span></div>
+  <h1>Every game in one <em>catalog</em></h1>
+  <p class="lead">The games page renders all 11 games from a single JSON file, so adding a game needs no new markup.</p>
+  <ul class="points">
+    <li><div class="ic"><i data-icon="file"></i></div><div><b>One data file</b><span>data/games.json holds subject, title, description, slug</span></div></li>
+    <li><div class="ic"><i data-icon="image"></i></div><div><b>Thumbnails by slug</b><span>Each card loads images/games/{slug}.webp</span></div></li>
+    <li><div class="ic"><i data-icon="tag"></i></div><div><b>Four subjects</b><span>6 Puzzle, 2 Mathematics, 2 Memory, 1 Vocabulary</span></div></li>
+    <li><div class="ic"><i data-icon="link"></i></div><div><b>Deep links</b><span>Play Now opens game.html?slug=… for that game</span></div></li>
+  </ul>
+  <div class="url"><i data-icon="globe"></i>qgame.pages.dev</div>
+</div>
+
+<div class="stage">
+  <div class="frame" style="left:20px; top:70px; width:560px;">
+    <div class="bar"><i></i><i></i><i></i><div class="addr">qgame.pages.dev/games.html</div></div>
+    <img src="shots/games-list.png" alt="">
+  </div>
+  <div class="cutout" style="left:452px; top:168px; width:226px;"><img src="shots/game-card.png" alt=""></div>
+  <div class="callout" style="left:535px; top:338px;"><span class="n">1</span>Subject tag</div>
+  <div class="callout" style="left:176px; top:470px;"><span class="n">2</span>Description from games.json</div>
+  <div class="callout" style="left:150px; top:598px;"><span class="n">3</span>Opens game.html?slug=card-battle</div>
+</div>
+
+<script src="icons.js"></script>
+</body>
+</html>

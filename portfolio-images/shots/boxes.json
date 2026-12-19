@@ -1,0 +1,24 @@
+{
+  "playMath": {
+    "navbar": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 72
+    },
+    "game": {
+      "x": 120,
+      "y": 88,
+      "w": 1200,
+      "h": 614.109375
+    },
+    "footer": {
+      "x": 0,
+      "y": 718.109375,
+      "w": 1440,
+      "h": 408.96875
+    },
+    "script": "https://qgame-studio.github.io/math-game/script.js",
+    "shadowMode": "open"
+  }
+}
